@@ -8,57 +8,51 @@ author_profile: true
 {% include base_path %}
 
 <style>
-/* Research page: topical tag in a left gutter, title-first typography. IDNS viridis palette. */
-.rsch-key{ font-size:.8rem; margin:.3rem 0 1.6rem; }
+/* Research page: topical tag in a left gutter, title-first typography. Color is kept for the topic tags and the
+   job market paper flag; links are navy text in brackets. */
+.rsch-key{ font-size:.8rem; margin:.3rem 0 1.6rem; max-width:none !important; }
 .rsch-key b{ font-weight:600; }
-.tag{ display:inline-block; font-size:.6rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase;
+.rsch-key .hint{ color:#6b6b6b; }
+html[data-theme="dark"] .rsch-key .hint{ color:#b9bdc2; }
+.rsch-key .rsch-tags{ display:flex; flex-wrap:nowrap; align-items:center; gap:.4rem; margin-top:.45rem; }
+.tag{ display:inline-block; font-size:.6rem; font-weight:600; letter-spacing:.02em; text-transform:uppercase;
   padding:.12rem .5rem; border-radius:1rem; white-space:nowrap; border:1px solid transparent; line-height:1.5; }
-.tag.urban  { background:rgba(59,82,139,.12);  color:#33477a; border-color:rgba(59,82,139,.30); }
-.tag.well   { background:rgba(33,145,140,.14); color:#13716b; border-color:rgba(33,145,140,.35); }
-.tag.method { background:rgba(68,1,84,.10);    color:#5a3168; border-color:rgba(68,1,84,.25); }
-
-.pub{ display:grid; grid-template-columns:8.5rem 1fr; gap:.15rem 1.3rem; align-items:start; margin:0 0 1.5rem; }
-.pub-tag{ padding-top:.25rem; display:flex; flex-direction:column; gap:.12rem; align-items:flex-start; }
-.pub-body{ min-width:0; }
-.pub-title{ margin:0 0 .25rem; font-size:1.02rem; font-weight:700; line-height:1.35; }
-.pub-flag{ display:inline-block; font-size:.62rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em;
-  color:#fff; background:#3B528B; border:none; border-radius:1rem; padding:.12rem .6rem; margin-left:.45rem; vertical-align:middle; }
-.pub-flag.pre{ background:#6a7480; }
-.pub-btn{ display:inline-block; font-size:.6rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
-  color:#13716b; background:rgba(33,145,140,.10); border:1px solid var(--vir-teal); border-radius:1rem;
-  padding:.08rem .5rem; margin-left:.4rem; vertical-align:middle; white-space:nowrap; }
-.pub-btn:hover{ background:var(--vir-teal); color:#fff; }
-.pub-btn .fa-fw{ font-size:.9em; margin-right:.2em; }
-/* All meta/note text shares ONE neutral gray (#6b6b6b), set apart from the black title. Sizes:
-   authors, journal, status, and abstract at .85rem; funding and presentations sit smaller at .72rem.
-   The journal was previously unsized (theme default, oversized) and black; it now matches the rest. */
-.pub-meta{ margin:0; font-size:.85rem; color:#6b6b6b; line-height:1.5; }
-.pub-journal{ margin:.15rem 0 .5rem; font-size:.85rem; color:#6b6b6b; line-height:1.45; }
-.pub-journal em{ font-style:italic; }
-.pub-fund{ margin:.2rem 0 0; font-size:.72rem; color:#6b6b6b; }
-/* (Co-)corresponding author marker and its legend, the same dagger the CV carries. */
-.pub-dag{ color:#3B528B; font-weight:700; }
-.pub-legend{ margin:-.6rem 0 1.6rem; font-size:.75rem; color:#6b6b6b; }
-.pub-status{ margin:.2rem 0 0; font-size:.85rem; color:#6b6b6b; font-style:italic; }
-.pub-status .pub-btn{ font-style:normal; }
-.pub details{ margin:.5rem 0 0; }
-.pub summary{ font-size:.85rem; cursor:pointer; color:#6b6b6b; }
-.pub details p{ font-size:.72rem; line-height:1.55; margin:.4rem 0 0; color:#6b6b6b; }
-/* Conference presentations: the smaller, tertiary tier, same gray, with a paragraph-space above. */
-.pub-pres{ margin:.5rem 0 0; font-size:.72rem; color:#6b6b6b; }
-
-@media (max-width:50em){
-  .pub{ grid-template-columns:1fr; gap:.3rem; }
-  .pub-tag{ flex-direction:row; padding-top:0; }
-}
-
-html[data-theme="dark"] .tag.urban  { background:rgba(110,140,210,.18); color:#aebfe6; border-color:rgba(110,140,210,.4); }
-html[data-theme="dark"] .tag.well   { background:rgba(45,170,160,.20);  color:#6fd0c8; border-color:rgba(45,170,160,.4); }
-html[data-theme="dark"] .tag.method { background:rgba(160,110,180,.20); color:#caa6da; border-color:rgba(160,110,180,.4); }
-html[data-theme="dark"] .pub-btn{ color:#6fd0c8; background:rgba(45,170,160,.15); border-color:rgba(45,170,160,.5); }
-html[data-theme="dark"] .pub-btn:hover{ background:#2daaa0; color:#0d1520; }
-html[data-theme="dark"] .pub-meta, html[data-theme="dark"] .pub-journal, html[data-theme="dark"] .pub-fund, html[data-theme="dark"] .pub-status, html[data-theme="dark"] .pub-pres, html[data-theme="dark"] .pub-legend, html[data-theme="dark"] .pub summary, html[data-theme="dark"] .pub details p{ color:#b5b5b5; }
-html[data-theme="dark"] .pub-dag{ color:#aebfe6; }
+.tag.urban  { background:rgba(59,82,139,.10);  color:#33477a; border-color:rgba(59,82,139,.28); }
+.tag.well   { background:rgba(33,145,140,.11); color:#13716b; border-color:rgba(33,145,140,.32); }
+.tag.method { background:rgba(94,201,98,.15);  color:#2f6b33; border-color:rgba(94,201,98,.50); }
+.rsch-key .rsch-tags .tag, .pub-tag .tag{ margin:0; }
+.pub{ grid-template-columns:9.2rem 1fr; gap:.15rem 1.2rem; margin:0 0 1.45rem; }
+.pub-tag{ padding-top:.15rem; }
+.pub-title{ margin:0 0 .2rem; font-size:.94rem; font-weight:600; line-height:1.35; }
+.pub-flag{ margin-left:0; font-weight:600; letter-spacing:.03em; font-size:.58rem; background:#3B528B; }
+.pub-meta, .pub-journal, .pub-status{ font-size:.82rem; color:#4d5358; margin:0; line-height:1.5; }
+.pub-journal{ margin:.05rem 0 0; }
+.pub-fund, .pub-pres{ font-size:.72rem; color:#6b6b6b; line-height:1.5; }
+.pub-fund{ margin:.25rem 0 0; }
+.pub-pres{ margin:.25rem 0 0; }
+.pub details{ margin:0; }
+.pub details p, .pub .pub-abs{ font-size:.77rem; line-height:1.6; color:#4d5358; margin:.35rem 0 .2rem; }
+.pub-links{ margin:.3rem 0 .1rem; display:flex; flex-wrap:wrap; gap:.35rem; }
+.pub-links a, .pub-links button{ display:inline-block; font:inherit; font-size:.7rem; font-weight:600; line-height:1.5; white-space:nowrap;
+  color:var(--ui-soft-text); background:var(--ui-soft-bg); border:1px solid var(--ui-soft-border); border-radius:4px;
+  padding:.12rem .55rem; text-decoration:none !important; cursor:pointer; }
+.pub-links a:hover, .pub-links button:hover, .pub-links button[aria-expanded="true"]{ background:var(--ui-soft-border); }
+.pub summary{ font-size:.79rem; color:var(--global-link-color); }
+.js-on .pub details > summary{ display:none; }
+.pub-dag{ color:#1f4480; }
+@media (max-width:50em){ .pub{ grid-template-columns:1fr; gap:.3rem; } .pub-tag{ padding-top:0; } }
+@media (max-width:767px){ .rsch-key .rsch-tags{ flex-wrap:wrap; } .tag{ font-size:.66rem; }
+  .pub-meta, .pub-journal, .pub-status{ font-size:.9rem; } .pub-links{ font-size:.9rem; line-height:1.8; }
+  .pub details p, .pub .pub-abs{ font-size:.86rem; } .pub-fund, .pub-pres{ font-size:.8rem; } .pub-title{ font-size:1.02rem; }
+  .pub-links a, .pub-links button{ font-size:.8rem; padding:.2rem .6rem; } }
+html[data-theme="dark"] .tag.urban  { background:rgba(150,172,222,.13); color:#b9c8ea; border-color:rgba(150,172,222,.32); }
+html[data-theme="dark"] .tag.well   { background:rgba(110,190,184,.13); color:#9fd2cd; border-color:rgba(110,190,184,.30); }
+html[data-theme="dark"] .tag.method { background:rgba(140,205,142,.13); color:#b0dcb1; border-color:rgba(140,205,142,.30); }
+html[data-theme="dark"] .pub-meta, html[data-theme="dark"] .pub-journal, html[data-theme="dark"] .pub-status,
+html[data-theme="dark"] .pub details p, html[data-theme="dark"] .pub .pub-abs{ color:#d2d5d9; }
+html[data-theme="dark"] .pub-fund, html[data-theme="dark"] .pub-pres{ color:#b9bdc2; }
+html[data-theme="dark"] .pub summary{ color:var(--global-link-color); }
+html[data-theme="dark"] .pub-dag{ color:#b9cbe6; }
 /* clickable topic filter */
 .rsch-key .tag{ cursor:pointer; user-select:none; }
 .rsch-key .tag-active{ box-shadow:0 0 0 2px currentColor inset; }
@@ -67,13 +61,23 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 .pub{ transition:opacity .2s; }
 .pub.pub-dim{ opacity:.15; }
 .pub-tag .tag.tag-off{ display:none; }  /* when a topic filter is active, hide a multi-tag paper's other-topic tags */
+.pub-flag.pre{ background:#6a7480; }
+.pub-dag{ font-weight:700; }
+.pub-legend{ margin:-.6rem 0 1.6rem; font-size:.75rem; color:#6b6b6b; }
+html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
+.pub{ display:grid; align-items:start; }
+.pub-tag{ display:flex; flex-direction:column; gap:.12rem; align-items:flex-start; }
+.pub-body{ min-width:0; }
+.pub-flag{ display:inline-block; text-transform:uppercase; color:#fff; border:none; border-radius:1rem; padding:.12rem .6rem; vertical-align:middle; }
+.pub-meta{ margin:0; } .pub-journal em{ font-style:italic; } .pub-status{ font-style:italic; }
+.pub summary{ cursor:pointer; }
 </style>
 
 **Fields:** Development Economics, Urban Economics, Behavioral & Experimental Economics
 
 **Profiles:** [Google Scholar](https://scholar.google.com/citations?user=WXqdhzsAAAAJ)
 
-<p class="rsch-key"><b>Research topics</b> <span style="opacity:.55">(click to filter)</span>&nbsp; <span class="tag all tag-active" role="button" tabindex="0">All</span> <span class="tag urban" role="button" tabindex="0">Urban &amp; Migration</span> <span class="tag well" role="button" tabindex="0">Wellbeing &amp; Education</span> <span class="tag method" role="button" tabindex="0">Methods &amp; Replication</span></p>
+<p class="rsch-key"><b>Research topics</b> <span class="hint">(click to filter)</span><span class="rsch-tags"><span class="tag all tag-active" role="button" tabindex="0">All</span> <span class="tag urban" role="button" tabindex="0">Urban &amp; Migration</span> <span class="tag well" role="button" tabindex="0">Wellbeing &amp; Education</span> <span class="tag method" role="button" tabindex="0">Methods &amp; Replication</span></span></p>
 
 ---
 
@@ -84,7 +88,7 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub-body">
 <p class="pub-title">Feeding the City: Rural Productivity and Urban Structural Change <span class="pub-flag">Job Market Paper</span></p>
 <p class="pub-meta">Solo-authored</p>
-<p class="pub-status"><a class="pub-btn" href="/files/Grigoryeva_JMP.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>Paper</a> <a class="pub-btn" href="/files/Grigoryeva_JMP_slides.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>Slides (15min)</a> <a class="pub-btn" href="https://grp.cepr.org/publications/steg-policy-brief/agricultural-productivity-structural-transformation-and-urbanization"><i class="fas fa-fw fa-link" aria-hidden="true"></i>STEG Policy Brief</a></p>
+<p class="pub-links"><a href="/files/Grigoryeva_JMP.pdf">Paper</a> <a href="/files/Grigoryeva_JMP_slides.pdf">Slides (15min)</a> <a href="https://grp.cepr.org/publications/steg-policy-brief/agricultural-productivity-structural-transformation-and-urbanization">STEG Policy Brief</a></p>
 <p class="pub-fund">Funding: STEG PhD Research Grant ($20,500); IHS Research &amp; Travel Grants ($12,800)</p>
 <details><summary>Abstract</summary><p>Agricultural productivity in the countryside can promote structural transformation in the cities it supplies with food. Using Indonesia's Transmigration Program, I exploit as-if-random variation in settlers' familiarity with farming conditions at their destinations, which affected the productivity of transmigration villages. I show that more productive rural hinterlands shift employment in nearby cities from agriculture toward manufacturing and services. Urban households consume more food while devoting a smaller share of their budgets to it, consistent with improved food availability supporting greater spending on manufactured goods and services. The gains in food consumption are accompanied by higher incomes and household spending, suggesting improvements in urban living standards. These employment gains are larger in cities with weaker access to international food markets, in line with their greater reliance on local food supply. I use a calibrated spatial model to examine this mechanism, showing how food trade facilitates urban structural transformation that rural-to-urban migration alone would not explain. The urban response to rural productivity gains therefore depends on the cost of trading food with the hinterland and with outside markets.</p></details>
 <p class="pub-pres">Presented at: CEGA Research Retreat (R²), UC Berkeley (2026); NEUDC, Cornell University (2026); UEA North American Meeting, Federal Reserve Bank of Chicago (2026, Honorable Mention, Prize for Best Student Paper); 10th Urbanization &amp; Development Conference, World Bank, Washington DC (2026); PacDev, UC Davis (2026); Development and Political Economics PhD Student Conference (DevPEC), Stanford (2026); UEA PhD Summer School, LSE (2026); University of Melbourne (2026); CEPR Paris Symposium, Paris (2025); University of Hawaii Applied Seminar (2025); Lindau Nobel Laureates Meeting, Germany (2025); IHS Migration Workshop, UC Davis (2025); Cities &amp; Development Workshop, Harvard (2024); IHS Trade Workshop, Harvard (2024); Economics of Migration Summer School, Mexico (2024)</p>
@@ -96,7 +100,8 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub-body">
 <p class="pub-title">Shootings, Stress, and Tests: Exposure to Violence and Educational Trajectories in Rio de Janeiro</p>
 <p class="pub-meta">with <a href="https://sites.google.com/view/viniciuspecanha/home">Vinicius Peçanha</a></p>
-<p class="pub-status">Draft available upon request. <a class="pub-btn" href="/files/Rio_Violence_Education_slides.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>Slides</a></p>
+<p class="pub-status">Draft available upon request.</p>
+<p class="pub-links"><a href="/files/Rio_Violence_Education_slides.pdf">Slides</a></p>
 <p class="pub-fund">Funding: Weiss Fund ($12,900); IHS Research &amp; Travel Grant; Jacobs Social Impact Summer Research Grant ($6,000)</p>
 <details><summary>Abstract</summary><p>A single high-stakes exam decides college access in much of the world, and in many cities of the Global South gun violence is routine in the weeks students sit it. We link shootings near Rio de Janeiro schools to an administrative panel that follows students from elementary school through college, comparing school-years with a shooting shortly before Brazil's national exam (ENEM) to school-years without one. Exposure lowers math scores by about 0.05 of a standard deviation, and by 0.20 among marginal students, yet on-time college entry does not move, a fairly precise null. The composition of entry changes instead: enrollment shifts from public into private institutions, take-up of federal student aid expands, and entrants avoid flagship public universities, consistent with Brazil's threshold-based admission rules. A few days of violence leaves the level of college access intact while durably re-sorting who pays for college, in which sector, and on what timeline.</p></details>
 <p class="pub-pres">Presented at: LACEA-LAMES Annual Meeting, Lima, Peru (2026, upcoming); Workshop on the Economics of Education, Universidad de los Andes, Santiago, Chile (2024); Urban Economics Association, Washington DC (2022, Honorable Mention, Prize for Best Student Paper); International &amp; Development Economics Summer School, Italy (2022)</p>
@@ -120,7 +125,7 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub-body">
 <p class="pub-title">Rural Spillovers of Urban Growth</p>
 <p class="pub-meta">with <a href="https://www.jpchauvin.com/">Juan Pablo Chauvin</a>, <a href="https://samuelasher.com/">Sam Asher</a>, and <a href="http://paulnovosad.com/">Paul Novosad</a></p>
-<p class="pub-status"><a class="pub-btn" href="/files/Rural_Spillovers_of_Urban_Growth.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>Paper</a></p>
+<p class="pub-links"><a href="/files/Rural_Spillovers_of_Urban_Growth.pdf">Paper</a></p>
 <p class="pub-fund">Funding: IHS Humane Studies Fellowships ($9,500, 2023-2025)</p>
 <details><summary>Abstract</summary><p>This paper estimates how urban employment growth affects population and non-farm employment in surrounding villages, and how these effects vary with distance from the city. Using census data for 256,000 Indian villages between 1998 and 2013, we identify these effects with a shift-share design that uses plausibly exogenous variation in nearby urban growth driven by national industry trends. A 10-percentage-point increase in nearby urban employment growth lowers village population growth by about 1.6 percentage points while raising non-farm employment growth by about 6.2 percentage points. Urban growth raises services employment and has no detectable effect on manufacturing. Near the city, the employment gains are largest in trade and services. Farther away, they are concentrated in resource extraction. A model in which growing cities draw workers from villages while creating demand for village services and resource products can account for these patterns and their variation with distance.</p></details>
 <p class="pub-pres">Presented at: European Meeting of the Urban Economics Association (EMUEA), Barcelona (2026)</p>
@@ -134,9 +139,10 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag well">Wellbeing &amp; Education</span></div>
 <div class="pub-body">
-<p class="pub-title">Beliefs, Information Sharing, and Mental Health Care Use Among University Students <sup class="pub-dag">&dagger;</sup> <a class="pub-btn" href="/papers/2026-06-JDE-Beliefs--information-sharing--and-mental-health-care.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>PDF</a> <a class="pub-btn" href="https://doi.org/10.1016/j.jdeveco.2025.103646"><i class="fas fa-fw fa-link" aria-hidden="true"></i>Link</a> <a class="pub-btn" href="/files/Student_Mental_Health_Mex_JDE_slides.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>Slides</a> <a class="pub-btn" href="https://voxdev.org/topic/health/can-correcting-misconceptions-about-therapy-help-students-seek-care"><i class="fas fa-fw fa-newspaper" aria-hidden="true"></i>VoxDev</a></p>
+<p class="pub-title">Beliefs, Information Sharing, and Mental Health Care Use Among University Students <sup class="pub-dag">&dagger;</sup></p>
 <p class="pub-meta">with <a href="https://alisher-batmanov.github.io/">Alisher Batmanov</a>, <a href="https://www.bruno-calderon.com/">Bruno Calderon-Hernandez</a>, <a href="https://robertoglz.github.io/">Roberto Gonzalez-Tellez</a>, and <a href="https://research.tec.mx/vivo-tec/display/PID_316616">Alejandro Guardiola-Ramirez</a> · <a href="https://www.socialscienceregistry.org/trials/14804">Pre-registration</a></p>
 <p class="pub-journal"><em>Journal of Development Economics</em> 180: 103646 (2026)</p>
+<p class="pub-links"><a href="/papers/2026-06-JDE-Beliefs--information-sharing--and-mental-health-care.pdf">PDF</a> <a href="https://doi.org/10.1016/j.jdeveco.2025.103646">Link</a> <a href="/files/Student_Mental_Health_Mex_JDE_slides.pdf">Slides</a> <a href="https://voxdev.org/topic/health/can-correcting-misconceptions-about-therapy-help-students-seek-care">VoxDev</a></p>
 <p class="pub-fund">Funding: Weiss Fund ($14,300); UC-MX Alianza Field Research Grant ($7,600); IHS Travel Research Grants ($7,000, 2023-2024)</p>
 <details><summary>Abstract</summary><p>This paper investigates the role of beliefs and stigma in shaping students' use of professional mental health services at a large private university in Mexico, where services are readily accessible. In a survey experiment with 680 students, we find that nearly 50% of students in distress do not receive professional support despite high awareness and perceived effectiveness, a substantial treatment gap. We document stigmatized beliefs correlated with this gap: three-quarters of students incorrectly believe that those in distress perform worse academically and that most students going to therapy are in severe distress. An information intervention correcting these beliefs increases students' sharing of on-campus mental health resources with peers and their willingness to recommend these resources to a friend in distress, yet it lowers willingness to pay for private therapy and does not reduce self-reported therapy use six months later.</p></details>
 <p class="pub-pres">Presented at: Melbourne Institute (2026); Advances with Field Experiments (AFE) Conference (2025); Field Experiments in Developing Countries (SEEDEC), Norway (2024); IEPS Seminar, Brazil (2024); UCSD-ITAM Collaborative Workshop, UC San Diego (2023); ITAM Applied Econometrics guest lecture (2023)</p>
@@ -146,9 +152,10 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag urban">Urban &amp; Migration</span></div>
 <div class="pub-body">
-<p class="pub-title">Income Strongly Moderates Climate-Driven Migration <a class="pub-btn" href="https://eartharxiv.org/repository/view/11088/"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>PDF</a></p>
+<p class="pub-title">Income Strongly Moderates Climate-Driven Migration</p>
 <p class="pub-meta">with <a href="https://gps.ucsd.edu/faculty-directory/gaurav-khanna.html">Gaurav Khanna</a>, <a href="https://ppolonik2.github.io/">Pascal Polonik</a>, <a href="https://jessicaswan.github.io/">Jessica Wan</a>, <a href="https://jacopolunghi.github.io/">Jacopo Lunghi</a>, and <a href="https://katericke.com/">Katharine Ricke</a></p>
 <p class="pub-journal"><em>PNAS</em>, conditionally accepted (2026)</p>
+<p class="pub-links"><a href="https://eartharxiv.org/repository/view/11088/">PDF</a></p>
 <details><summary>Abstract</summary><p>Understanding how climate change will reshape human migration remains an open empirical challenge. Migration decisions reflect a complex interplay of environmental and socioeconomic factors, yet existing data and models have struggled to capture this interaction at a global scale. To address this, we assemble spatially granular, long-panel migration data covering nearly the entire world and develop a statistical model that captures how both climate and income dynamics shape rural-to-urban migration responses. Using this new approach, we uncover a strong and globally robust dependence of climate-driven migration on income levels, as well as a nonlinear relationship between internal migration and climate. We then use these relationships, together with international migration data, to project how immigration pressures will be shaped by the interaction between warming and income growth. Our findings show that the magnitude and geography of climate-induced migration will depend critically on how quickly incomes rise across the world.</p></details>
 </div>
 </div>
@@ -166,9 +173,10 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag urban">Urban &amp; Migration</span></div>
 <div class="pub-body">
-<p class="pub-title">Stay-at-Home Orders, Social Distancing, and Trust <a class="pub-btn" href="https://link.springer.com/article/10.1007/s00148-021-00848-z"><i class="fas fa-fw fa-link" aria-hidden="true"></i>Link</a></p>
+<p class="pub-title">Stay-at-Home Orders, Social Distancing, and Trust</p>
 <p class="pub-meta">with <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a> and <a href="https://sites.google.com/georgetown.edu/lamiskattan/home">Lamis Kattan</a></p>
 <p class="pub-journal"><em>Journal of Population Economics</em> 34(4): 1321-1354 (2021)</p>
+<p class="pub-links"><a href="https://link.springer.com/article/10.1007/s00148-021-00848-z">Link</a></p>
 <details><summary>Abstract</summary><p>A clear understanding of community response to government decisions is crucial for policy makers and health officials during the COVID-19 pandemic. In this study, we document the determinants of implementation and compliance with stay-at-home orders in the USA, focusing on trust and social capital. Using cell phone data measuring changes in non-essential trips and average distance traveled, we find that mobility decreases significantly more in high-trust counties than in low-trust counties after the stay-at-home orders are implemented, with larger effects for more stringent orders. We also provide evidence that the estimated effect on post-order compliance is especially large for confidence in the press and governmental institutions, and relatively smaller for confidence in medicine and in science.</p></details>
 </div>
 </div>
@@ -176,9 +184,10 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag urban">Urban &amp; Migration</span></div>
 <div class="pub-body">
-<p class="pub-title">The Price Ripple Effect in the Vancouver Housing Market <sup class="pub-dag">&dagger;</sup> <a class="pub-btn" href="https://doi.org/10.1080/02723638.2019.1567202"><i class="fas fa-fw fa-link" aria-hidden="true"></i>Link</a></p>
+<p class="pub-title">The Price Ripple Effect in the Vancouver Housing Market <sup class="pub-dag">&dagger;</sup></p>
 <p class="pub-meta">with <a href="https://blogs.ubc.ca/dley/">David Ley</a></p>
 <p class="pub-journal"><em>Urban Geography</em> 40(8): 1168-1190 (2019)</p>
+<p class="pub-links"><a href="https://doi.org/10.1080/02723638.2019.1567202">Link</a></p>
 <p class="pub-fund">Funding: Neighborhood Change Research Grant ($11,000)</p>
 <details><summary>Abstract</summary><p>Models of housing market dynamics examine the spatial diffusion of price changes from an epicenter through a regional or national network of geographic units. Less common has been the study of a ripple effect of price changes within a single metropolitan area, with implications for the erosion of residential affordability. Such trends have particular salience in the Vancouver metropolitan area, the least affordable housing market in North America. Using quarterly price data from local real estate boards, we examine price changes through municipal regions from 2005-2017, a period including several externally-induced price shocks. A time lag of three months consistently exists in the communication of price shocks from an originating epicenter to other parts of the metropolitan region, with longer lags for several more distant municipalities, confirming the presence of an intra-metropolitan ripple effect.</p></details>
 </div>
@@ -192,9 +201,10 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag method">Methods &amp; Replication</span></div>
 <div class="pub-body">
-<p class="pub-title">Reproducibility and Robustness of Economics and Political Science Research <a class="pub-btn" href="https://doi.org/10.1038/s41586-026-10251-x"><i class="fas fa-fw fa-link" aria-hidden="true"></i>Link</a></p>
+<p class="pub-title">Reproducibility and Robustness of Economics and Political Science Research</p>
 <p class="pub-meta">with <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a>, <a href="https://sites.google.com/view/derekmikola/">Derek Mikola</a>, <a href="https://sites.google.com/site/nikolaimcook/home">Nikolai Cook</a>, et al. (347 authors in total; Institute for Replication)</p>
 <p class="pub-journal"><em>Nature</em> 652(8108): 151-156 (2026)</p>
+<p class="pub-links"><a href="https://doi.org/10.1038/s41586-026-10251-x">Link</a></p>
 <details><summary>Abstract</summary><p>Reproducibility efforts strengthen science by testing the reliability of published findings and promoting self-correction. Computational reproductions, whereby independent researchers reproduce the results of published studies, are an essential diagnostic tool. We reproduced original analyses and conducted robustness checks of 110 articles published in leading economics and political science journals with mandatory data- and code-sharing policies. More than 85% of published claims were computationally reproducible. In robustness checks, 72% of statistically significant estimates remained significant and in the same direction, and the median reproduced effect size was 99% of the originally published effect size. Six independent research teams then examined 12 pre-specified hypotheses about the determinants of robustness: teams with more experience found lower levels of robustness, and robustness did not correlate with author characteristics or data availability.</p></details>
 </div>
 </div>
@@ -202,9 +212,10 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag method">Methods &amp; Replication</span></div>
 <div class="pub-body">
-<p class="pub-title">AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science <a class="pub-btn" href="https://doi.org/10.1073/pnas.2524747123"><i class="fas fa-fw fa-link" aria-hidden="true"></i>Link</a></p>
+<p class="pub-title">AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science</p>
 <p class="pub-meta">with <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a>, <a href="https://valenta.dev/">David Valenta</a>, <a href="http://alexandrumarcoci.com/">Alexandru Marcoci</a>, et al. (272 authors in total; Institute for Replication)</p>
 <p class="pub-journal"><em>Proceedings of the National Academy of Sciences (PNAS)</em> 123(22): e2524747123 (2026)</p>
+<p class="pub-links"><a href="https://doi.org/10.1073/pnas.2524747123">Link</a></p>
 <details><summary>Abstract</summary><p>Large language models (LLMs) such as ChatGPT are transforming how scientists conduct and validate research, yet computational reproducibility and error detection remain expensive and labor-intensive. We experimentally test how collaboration between researchers and LLM assistants influences the reproduction of quantitative social science findings. We randomly assigned 288 researchers to 103 teams working under three conditions: human-only, AI-assisted (ChatGPT as a collaborative tool), or AI-led (ChatGPT with minimal human oversight). Teams reproduced published results from leading social science journals, detected coding errors, and proposed robustness checks. Human-only and AI-assisted teams achieved comparable reproduction rates (94% vs. 91%), and human-only teams identified more major coding errors. Both substantially outperformed AI-led teams, which achieved a 37% reproduction rate, detected fewer errors, and proposed weaker robustness checks. Expert human judgment currently remains indispensable for reliable empirical verification.</p></details>
 </div>
 </div>
@@ -234,8 +245,9 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <div class="pub">
 <div class="pub-tag"><span class="tag well">Wellbeing &amp; Education</span></div>
 <div class="pub-body">
-<p class="pub-title">Importance of Peers in Teaching: A Peer-Support Intervention on a Tutoring Platform <a class="pub-btn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552038"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>PDF</a></p>
+<p class="pub-title">Importance of Peers in Teaching: A Peer-Support Intervention on a Tutoring Platform</p>
 <p class="pub-meta">with <a href="https://alisher-batmanov.github.io/">Alisher Batmanov</a> · SSRN Working Paper (2025)</p>
+<p class="pub-links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552038">PDF</a></p>
 <details><summary>Abstract</summary><p>We design and test a novel tutor-training intervention on a tutoring platform, with a focus on peer-group discussions. Roughly 2,000 university-student volunteer tutors lead math sessions for around 8,000 schoolchildren. By comparing Social and Emotional Learning (SEL) training with and without peer-group discussions, we isolate the role of peer connections in improving teaching, self-confidence, and communication. Pilot results indicate that students assigned to tutors who participated in peer-group discussions show larger gains in endline math scores than those whose tutors trained individually or without SEL training; tutors trained in peer groups also feel more connected and supported.</p></details>
 </div>
 </div>
@@ -297,6 +309,23 @@ html[data-theme="dark"] .tag.all{ background:#333a44; color:#cbd2da; border-colo
 <p class="pub-meta">TEDxUBC talk, University of British Columbia (2019) · <a href="https://www.ted.com/talks/idaliya_grigoryeva_slums_of_hope_opportunities_in_the_developing_world">Watch on TED</a></p>
 </div>
 </div>
+
+<script>
+/* Put an "Abstract" button first in each entry's row of paper buttons. Without JavaScript the native
+   "Abstract" triangle stays, so nothing is hidden from anyone. */
+(function(){
+  document.body.classList.add('js-on');
+  [].forEach.call(document.querySelectorAll('.pub-body'), function(body){
+    var det=body.querySelector('details'); if(!det) return;
+    var row=body.querySelector('.pub-links');
+    if(!row){ row=document.createElement('p'); row.className='pub-links'; body.insertBefore(row, body.querySelector('.pub-fund, details, .pub-pres')); }
+    var b=document.createElement('button'); b.type='button'; b.textContent='Abstract'; b.setAttribute('aria-expanded','false');
+    b.addEventListener('click', function(){ det.open=!det.open; b.setAttribute('aria-expanded', det.open ? 'true' : 'false'); });
+    row.insertBefore(b, row.firstChild);
+    row.parentNode.insertBefore(det, row.nextSibling);
+  });
+})();
+</script>
 
 <script>
 (function(){

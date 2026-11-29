@@ -18,12 +18,10 @@ $serif                      : Georgia, Times, serif;
 $sans-serif-system          : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
-/* Site typeface: Lora (matches co-author Alisher Batmanov's site). Loaded from Google Fonts in
-   _includes/head/custom.html. Lora is a serif, so it falls back to Georgia/Times, not the old system
-   sans stack (now $sans-serif-system, kept only as a reference). Repointed $sans-serif itself so the
-   components that hard-code it (nav, masthead, buttons, forms, archive) follow without touching each. */
-$lora                       : "Lora", Georgia, Times, serif;
-$sans-serif                 : $lora;
+/* Site typeface: the reader's own system sans serif (San Francisco on Macs, Segoe UI on Windows, Roboto on
+   Android), so nothing is downloaded. Chosen on November 28, 2026 in place of Lora. $sans-serif is the one
+   variable the components that hard-code a face read (nav, masthead, buttons, forms, archive). */
+$sans-serif                 : -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
 /* Sans serif typefaces */
 $sans-serif-narrow          : $sans-serif;
@@ -46,9 +44,9 @@ $type-size-6                : 0.75em;   // ~12px
 $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
-$global-font-family         : $lora;
-$header-font-family         : $lora;
-$caption-font-family        : $lora;
+$global-font-family         : $sans-serif;
+$header-font-family         : $sans-serif;
+$caption-font-family        : $sans-serif;
 
 /* ==========================================================================
    Breakpoints

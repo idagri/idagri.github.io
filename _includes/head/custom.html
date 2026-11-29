@@ -2,11 +2,6 @@
 
 <!-- start custom head snippets -->
 
-<!-- Site typeface: Lora (Google Fonts). Roman + italic, weights 400-700, to cover body, headings,
-     <em> journal names, and the bold weights the per-page CSS uses. display=swap avoids invisible text. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap">
 
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
@@ -63,9 +58,9 @@
 .greedy-nav .masthead__menu-item.has-sub:focus-within .submenu{ display:block; }
 .greedy-nav .submenu li{ margin:0; }
 .greedy-nav .submenu a{ display:block; padding:.4rem .9rem; font-size:.82rem; white-space:nowrap; color:#494e52; }
-.greedy-nav .submenu a:hover{ background:rgba(33,145,140,.12); color:#13716b; }
+.greedy-nav .submenu a:hover{ background:var(--ui-soft-bg); color:var(--global-link-color); }
 .author__cv{ margin:.3rem 0 .2rem; }
-.author__cv a{ font-size:.7rem; }
+
 html[data-theme="dark"] .greedy-nav .submenu{ background:#252a33; border-color:#3a3f48; }
 html[data-theme="dark"] .greedy-nav .submenu a{ color:#cfd3d8; }
 html[data-theme="dark"] .greedy-nav .masthead__menu-item.nav-extra-first{ border-left-color:#3a3f48; }
@@ -80,9 +75,7 @@ html[data-theme="dark"] .greedy-nav .masthead__menu-item.nav-extra > a{ color:#b
 /* ---- Design refinements: viridis system, readability, accessibility ---- */
 :root{
   --vir-purple:#440154; --vir-blue:#31688e; --vir-teal:#21918c; --vir-green:#35b779; --vir-yellow:#fde725;
-  --global-link-color:#2c6e8f; --global-link-color-hover:#21918c;
 }
-html[data-theme="dark"]{ --global-link-color:#6fd0c8; --global-link-color-hover:#8fded8; }
 
 /* sidebar avatar: the photo's own rectangle, shown whole, with no circular crop or frame */
 .author__avatar img{ aspect-ratio:auto; object-fit:contain; border-radius:0;
@@ -110,16 +103,6 @@ html[data-theme="dark"] .author__pronouns{ color:#aeb6c0; }
   .author__cv{ margin-top:.6rem; }
 }
 
-/* wide desktops: a wider sidebar, which is what lets the profile photo be larger. The theme caps
-   the sidebar at 250px, so that cap is lifted too. The sidebar gains 30px and the body text moves
-   right by 40px, taken from the 211px of empty space that sat to the right of the text column, so
-   the reading measure is unchanged and the photo clears the text by about 28px instead of 18px */
-@media screen and (min-width:1280px){
-  .sidebar{ width:275px; max-width:275px; }
-  /* two wrappers to move, since single pages use .page and list pages use .archive */
-  .page{ padding-left:93px; padding-right:171px; }
-  .archive{ padding-left:93px; }
-}
 
 /* Supporting detail under a degree: italic and a touch smaller, so the degree leads and the
    fellowships read as the line under it. The colour is left alone, because these are the awards a
@@ -130,7 +113,7 @@ html[data-theme="dark"] .author__pronouns{ color:#aeb6c0; }
 .author__urls li{ white-space:normal; word-break:break-word; }
 
 /* readable line length for prose; figures, tables, and custom grids stay full width */
-.archive > p, .archive > ul, .archive > ol, .archive > blockquote{ max-width:46rem; }
+.archive > p, .archive > ul, .archive > ol, .archive > blockquote{ max-width:38rem; line-height:1.55; }
 .archive > p{ text-wrap:pretty; }
 
 /* home-page headline so the landing page has the same title hierarchy as every other page */
@@ -140,9 +123,9 @@ html[data-theme="dark"] .author__pronouns{ color:#aeb6c0; }
 html[data-theme="dark"] .home-hero h1{ color:#eef1f4; }
 html[data-theme="dark"] .home-hero p{ color:#aeb6c0; }
 
-/* one heading system across pages: consistent size + viridis-teal section rule */
-.archive > h2{ font-size:1.3rem; font-weight:700; line-height:1.25; margin:2.2rem 0 .7rem;
-  border-bottom:2px solid var(--vir-teal); padding-bottom:.2rem; text-wrap:balance; }
+/* one heading system across pages: consistent size + a thin gray section rule (gray, so the page holds less color) */
+.archive > h2{ font-size:1.18rem; font-weight:700; line-height:1.25; margin:2.2rem 0 .7rem;
+  border-bottom:1px solid var(--rule); padding-bottom:.25rem; text-wrap:balance; }
 .archive > h3{ font-size:1.12rem; font-weight:700; margin:1.6rem 0 .5rem; text-wrap:balance; }
 .page__title{ text-wrap:balance; }
 .archive > .page__title:empty{ display:none; }  /* hide blank title block on the home page */
@@ -152,6 +135,83 @@ html[data-theme="dark"] .home-hero p{ color:#aeb6c0; }
   .archive table{ display:block; width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
   .greedy-nav a{ padding-top:.55rem; padding-bottom:.55rem; }
 }
+/* ---- Redesign (November 2026): system sans serif, navy links, more space beside the photo ---- */
+:root{
+  --rule:#d9dde2;
+  --global-link-color:#1f4480; --global-link-color-hover:#12305f; --global-link-color-visited:#1f4480;
+  --ui-soft-bg:#edf1f6; --ui-soft-border:#d3dce7; --ui-soft-text:#3a5270;
+}
+html[data-theme="dark"]{
+  --rule:#3d444d;
+  --global-bg-color:#22262c; --global-base-color:#22262c; --global-footer-bg-color:#1d2126; --global-text-color:#dfe3e8;
+  --global-border-color:#3d444d; --global-masthead-link-color:#e8ebef; --global-masthead-link-color-hover:#b9cbe6;
+  --global-link-color:#b9cbe6; --global-link-color-hover:#dbe6f5; --global-link-color-visited:#b9cbe6;
+  --ui-soft-bg:#313944; --ui-soft-border:#434d5a; --ui-soft-text:#c9d5e4;
+}
+/* a sans serif reads larger than Lora at the same size, so body text steps down on screens above a phone */
+@media screen and (min-width:768px){ body{ font-size:.9rem; } }
+.archive > p, .archive > ul, .archive > ol, .archive > blockquote{ max-width:38rem; line-height:1.55; }
+.archive a, .page__content a{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.18em;
+  text-decoration-color:rgba(31,68,128,.28); }
+html[data-theme="dark"] .archive a, html[data-theme="dark"] .page__content a{ text-decoration-color:rgba(185,203,230,.35); }
+.archive a:hover, .page__content a:hover{ text-decoration-color:currentColor; }
+.page__title{ line-height:1.15; }
+
+/* one centered page 1140px wide, the same for the menu bar and the text, with a fixed gap beside the photo */
+@media screen and (min-width:1024px){
+  #main, .masthead__inner-wrap{ max-width:1100px; }
+  /* the sidebar sits in the page instead of being pinned, so a short laptop screen never hides its last links; the
+     theme's menu script writes a top padding onto it for the pinned layout, which the !important cancels */
+  .sidebar{ position:static; top:auto; height:auto; max-height:none; overflow:visible; padding-top:0 !important; }
+  .sidebar{ width:225px; max-width:225px; margin-right:0; padding-right:0; }
+  .archive, .page{ float:right; width:calc(100% - 225px - 3rem); padding-left:0; padding-right:0; margin-right:0; }
+  .sidebar .author__avatar, .sidebar .author__content, .sidebar .author__urls-wrapper{ max-width:225px; }
+}
+/* on a tall screen the whole sidebar fits, so it stays in view while the page scrolls */
+@media screen and (min-width:1024px) and (min-height:900px){ .sidebar{ position:sticky; top:86px; } }
+@media screen and (min-width:1180px){
+  .sidebar{ width:250px; max-width:250px; }
+  .archive, .page{ width:calc(100% - 250px - 3.4rem); }
+  .sidebar .author__avatar, .sidebar .author__content, .sidebar .author__urls-wrapper{ max-width:250px; }
+}
+.author__avatar img{ border-radius:4px; }
+.sidebar p, .sidebar li, .author__urls a{ font-size:.78rem; }
+.sidebar .author__name{ font-size:1.02rem; margin-top:.8rem; }
+.author__pronouns{ font-size:.78rem; }
+.author__bio{ line-height:1.5; }
+.author__cv{ margin:.3rem 0 .2rem; }
+.author__cv a.btn--inverse, .author__urls-wrapper button.btn--inverse{ color:var(--ui-soft-text) !important; background:var(--ui-soft-bg); border:1px solid var(--ui-soft-border) !important; font-size:.72rem; }
+.author__cv a.btn--inverse:hover, .author__urls-wrapper button.btn--inverse:hover{ color:var(--ui-soft-text) !important; background:var(--ui-soft-border); }
+html[data-theme="dark"] .archive hr{ border-top-color:#5d6369; }
+html[data-theme="dark"] .masthead::after{ background:#5d6369; }
+/* Teaching, Lab, Resources, Outdoors: PDF buttons in the same blue-gray as the CV button, and readable night colors */
+body .archive a.eval-chip, .page__content a.eval-chip, .archive a.skills-all{ color:var(--ui-soft-text); background:var(--ui-soft-bg); border:1px solid var(--ui-soft-border); border-radius:4px; text-transform:none; letter-spacing:0; }
+body .archive a.eval-chip:hover, .archive a.skills-all:hover{ background:var(--ui-soft-border); color:var(--ui-soft-text); text-decoration:none; }
+body .archive a.eval-chip{ font-size:.74rem; } .archive a.skills-all{ font-size:.7rem; font-weight:600; }
+body .tt .grp .grp-all a{ color:var(--global-link-color) !important; }
+html[data-theme="dark"] body .tt thead{ background:transparent; }
+html[data-theme="dark"] body .tt th{ background:#3c4a4a; color:#b5dad6; border-bottom-color:#5f8586; }
+html[data-theme="dark"] body .tt.ins th{ background:#414a59; color:#c3d0ea; border-bottom-color:#6d7c98; }
+html[data-theme="dark"] body .proj-group h3, html[data-theme="dark"] body .ds-guide th{ color:#a9d3cf; }
+html[data-theme="dark"] body .ds-guide th{ border-color:#5f8586; }
+html[data-theme="dark"] body .proj-group h3, html[data-theme="dark"] body .out-sec{ border-color:var(--rule); }
+html[data-theme="dark"] body .proj-tools, html[data-theme="dark"] .proj-wip{ color:#b4bbc2; }
+html[data-theme="dark"] body .adv-badge{ background:#5f8586; color:#fff; }
+html[data-theme="dark"] body .out-stat b{ color:#a9d3cf; }
+html[data-theme="dark"] body .out-sec{ color:#a9d3cf; }
+html[data-theme="dark"] body .out-results a{ color:#c9d2da; }
+html[data-theme="dark"] body .ds-youth, html[data-theme="dark"] .place{ color:#b5dad6; }
+html[data-theme="dark"] body .out-pb{ color:#a9d3cf; }
+html[data-theme="dark"] body .archive a.skills-all, html[data-theme="dark"] body .archive a.eval-chip{ color:var(--ui-soft-text); background:var(--ui-soft-bg); border-color:var(--ui-soft-border); }
+html[data-theme="dark"] body .archive a.skills-all:hover, html[data-theme="dark"] body .archive a.eval-chip:hover{ color:var(--ui-soft-text); background:var(--ui-soft-border); }
+body .out-stats{ gap:1.1rem; } body .out-stat{ min-width:8rem; }
+body .tt .grp .grp-all{ font-size:.67rem; }
+/* section headings on the Outdoors and Lab pages follow the thin gray rule too */
+body .out-sec, body .proj-group h3{ border-bottom:1px solid var(--rule); }
+.page__content .home-jmp{ margin:-.3rem 0 1.4rem; }
+.page__content .home-jmp-btns{ display:inline-flex; gap:.35rem; margin-left:.3rem; vertical-align:1px; }
+.page__content .home-jmp-btns a{ font-size:.7rem; font-weight:600; color:var(--ui-soft-text); background:var(--ui-soft-bg); border:1px solid var(--ui-soft-border); border-radius:4px; padding:.1rem .55rem; text-decoration:none; white-space:nowrap; }
+.page__content .home-jmp-btns a:hover{ background:var(--ui-soft-border); }
 </style>
 
 <!-- end custom head snippets -->
