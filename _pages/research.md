@@ -68,6 +68,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 .pub{ display:grid; align-items:start; }
 .pub-tag{ display:flex; flex-direction:column; gap:.12rem; align-items:flex-start; }
 .pub-body{ min-width:0; }
+@media (max-width:50em){ .pub-tag{ flex-direction:row; flex-wrap:wrap; gap:.3rem; } }
 .pub-flag{ display:inline-block; text-transform:uppercase; color:#fff; border:none; border-radius:1rem; padding:.12rem .6rem; vertical-align:middle; }
 .pub-meta{ margin:0; } .pub-journal em{ font-style:italic; } .pub-status{ font-style:italic; }
 .pub summary{ cursor:pointer; }
