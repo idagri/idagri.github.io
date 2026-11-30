@@ -80,8 +80,6 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 
 <p class="rsch-key"><b>Research topics</b> <span class="hint">(click to filter)</span><span class="rsch-tags"><span class="tag all tag-active" role="button" tabindex="0">All</span> <span class="tag urban" role="button" tabindex="0">Urban &amp; Migration</span> <span class="tag well" role="button" tabindex="0">Wellbeing &amp; Education</span> <span class="tag method" role="button" tabindex="0">Methods &amp; Replication</span></span></p>
 
----
-
 ## Working Papers
 
 <div class="pub">
@@ -133,17 +131,15 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 </div>
 </div>
 
----
-
 ## Publications
 
 <div class="pub">
 <div class="pub-tag"><span class="tag well">Wellbeing &amp; Education</span></div>
 <div class="pub-body">
 <p class="pub-title">Beliefs, Information Sharing, and Mental Health Care Use Among University Students <sup class="pub-dag">&dagger;</sup></p>
-<p class="pub-meta">with <a href="https://alisher-batmanov.github.io/">Alisher Batmanov</a>, <a href="https://www.bruno-calderon.com/">Bruno Calderon-Hernandez</a>, <a href="https://robertoglz.github.io/">Roberto Gonzalez-Tellez</a>, and <a href="https://research.tec.mx/vivo-tec/display/PID_316616">Alejandro Guardiola-Ramirez</a> · <a href="https://www.socialscienceregistry.org/trials/14804">Pre-registration</a></p>
+<p class="pub-meta">with <a href="https://alisher-batmanov.github.io/">Alisher Batmanov</a>, <a href="https://www.bruno-calderon.com/">Bruno Calderon-Hernandez</a>, <a href="https://robertoglz.github.io/">Roberto Gonzalez-Tellez</a>, and <a href="https://research.tec.mx/vivo-tec/display/PID_316616">Alejandro Guardiola-Ramirez</a></p>
 <p class="pub-journal"><em>Journal of Development Economics</em> 180: 103646 (2026)</p>
-<p class="pub-links"><a href="/papers/2026-06-JDE-Beliefs--information-sharing--and-mental-health-care.pdf">PDF</a> <a href="https://doi.org/10.1016/j.jdeveco.2025.103646">Link</a> <a href="/files/Student_Mental_Health_Mex_JDE_slides.pdf">Slides</a> <a href="https://voxdev.org/topic/health/can-correcting-misconceptions-about-therapy-help-students-seek-care">VoxDev</a></p>
+<p class="pub-links"><a href="/papers/2026-06-JDE-Beliefs--information-sharing--and-mental-health-care.pdf">Paper</a> <a href="https://doi.org/10.1016/j.jdeveco.2025.103646">Journal</a> <a href="/files/Student_Mental_Health_Mex_JDE_slides.pdf">Slides</a> <a href="https://voxdev.org/topic/health/can-correcting-misconceptions-about-therapy-help-students-seek-care">VoxDev</a> <a href="https://www.socialscienceregistry.org/trials/14804">Pre-registration</a></p>
 <p class="pub-fund">Funding: Weiss Fund ($14,300); UC-MX Alianza Field Research Grant ($7,600); IHS Travel Research Grants ($7,000, 2023-2024)</p>
 <details><summary>Abstract</summary><p>This paper investigates the role of beliefs and stigma in shaping students' use of professional mental health services at a large private university in Mexico, where services are readily accessible. In a survey experiment with 680 students, we find that nearly 50% of students in distress do not receive professional support despite high awareness and perceived effectiveness, a substantial treatment gap. We document stigmatized beliefs correlated with this gap: three-quarters of students incorrectly believe that those in distress perform worse academically and that most students going to therapy are in severe distress. An information intervention correcting these beliefs increases students' sharing of on-campus mental health resources with peers and their willingness to recommend these resources to a friend in distress, yet it lowers willingness to pay for private therapy and does not reduce self-reported therapy use six months later.</p></details>
 <p class="pub-pres">Presented at: Melbourne Institute (2026); Advances with Field Experiments (AFE) Conference (2025); Field Experiments in Developing Countries (SEEDEC), Norway (2024); IEPS Seminar, Brazil (2024); UCSD-ITAM Collaborative Workshop, UC San Diego (2023); ITAM Applied Econometrics guest lecture (2023)</p>
@@ -156,7 +152,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <p class="pub-title">Income Strongly Moderates Climate-Driven Migration</p>
 <p class="pub-meta">with <a href="https://gps.ucsd.edu/faculty-directory/gaurav-khanna.html">Gaurav Khanna</a>, <a href="https://ppolonik2.github.io/">Pascal Polonik</a>, <a href="https://jessicaswan.github.io/">Jessica Wan</a>, <a href="https://jacopolunghi.github.io/">Jacopo Lunghi</a>, and <a href="https://katericke.com/">Katharine Ricke</a></p>
 <p class="pub-journal"><em>PNAS</em>, conditionally accepted (2026)</p>
-<p class="pub-links"><a href="https://eartharxiv.org/repository/view/11088/">PDF</a></p>
+<p class="pub-links"><a href="https://eartharxiv.org/repository/view/11088/">Paper</a></p>
 <details><summary>Abstract</summary><p>Understanding how climate change will reshape human migration remains an open empirical challenge. Migration decisions reflect a complex interplay of environmental and socioeconomic factors, yet existing data and models have struggled to capture this interaction at a global scale. To address this, we assemble spatially granular, long-panel migration data covering nearly the entire world and develop a statistical model that captures how both climate and income dynamics shape rural-to-urban migration responses. Using this new approach, we uncover a strong and globally robust dependence of climate-driven migration on income levels, as well as a nonlinear relationship between internal migration and climate. We then use these relationships, together with international migration data, to project how immigration pressures will be shaped by the interaction between warming and income growth. Our findings show that the magnitude and geography of climate-induced migration will depend critically on how quickly incomes rise across the world.</p></details>
 </div>
 </div>
@@ -177,7 +173,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <p class="pub-title">Stay-at-Home Orders, Social Distancing, and Trust</p>
 <p class="pub-meta">with <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a> and <a href="https://sites.google.com/georgetown.edu/lamiskattan/home">Lamis Kattan</a></p>
 <p class="pub-journal"><em>Journal of Population Economics</em> 34(4): 1321-1354 (2021)</p>
-<p class="pub-links"><a href="https://link.springer.com/article/10.1007/s00148-021-00848-z">Link</a></p>
+<p class="pub-links"><a href="https://link.springer.com/article/10.1007/s00148-021-00848-z">Journal</a></p>
 <details><summary>Abstract</summary><p>A clear understanding of community response to government decisions is crucial for policy makers and health officials during the COVID-19 pandemic. In this study, we document the determinants of implementation and compliance with stay-at-home orders in the USA, focusing on trust and social capital. Using cell phone data measuring changes in non-essential trips and average distance traveled, we find that mobility decreases significantly more in high-trust counties than in low-trust counties after the stay-at-home orders are implemented, with larger effects for more stringent orders. We also provide evidence that the estimated effect on post-order compliance is especially large for confidence in the press and governmental institutions, and relatively smaller for confidence in medicine and in science.</p></details>
 </div>
 </div>
@@ -188,7 +184,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <p class="pub-title">The Price Ripple Effect in the Vancouver Housing Market <sup class="pub-dag">&dagger;</sup></p>
 <p class="pub-meta">with <a href="https://blogs.ubc.ca/dley/">David Ley</a></p>
 <p class="pub-journal"><em>Urban Geography</em> 40(8): 1168-1190 (2019)</p>
-<p class="pub-links"><a href="https://doi.org/10.1080/02723638.2019.1567202">Link</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1080/02723638.2019.1567202">Journal</a></p>
 <p class="pub-fund">Funding: Neighborhood Change Research Grant ($11,000)</p>
 <details><summary>Abstract</summary><p>Models of housing market dynamics examine the spatial diffusion of price changes from an epicenter through a regional or national network of geographic units. Less common has been the study of a ripple effect of price changes within a single metropolitan area, with implications for the erosion of residential affordability. Such trends have particular salience in the Vancouver metropolitan area, the least affordable housing market in North America. Using quarterly price data from local real estate boards, we examine price changes through municipal regions from 2005-2017, a period including several externally-induced price shocks. A time lag of three months consistently exists in the communication of price shocks from an originating epicenter to other parts of the metropolitan region, with longer lags for several more distant municipalities, confirming the presence of an intra-metropolitan ripple effect.</p></details>
 </div>
@@ -205,7 +201,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <p class="pub-title">Reproducibility and Robustness of Economics and Political Science Research</p>
 <p class="pub-meta">with <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a>, <a href="https://sites.google.com/view/derekmikola/">Derek Mikola</a>, <a href="https://sites.google.com/site/nikolaimcook/home">Nikolai Cook</a>, et al. (347 authors in total; Institute for Replication)</p>
 <p class="pub-journal"><em>Nature</em> 652(8108): 151-156 (2026)</p>
-<p class="pub-links"><a href="https://doi.org/10.1038/s41586-026-10251-x">Link</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1038/s41586-026-10251-x">Journal</a></p>
 <details><summary>Abstract</summary><p>Reproducibility efforts strengthen science by testing the reliability of published findings and promoting self-correction. Computational reproductions, whereby independent researchers reproduce the results of published studies, are an essential diagnostic tool. We reproduced original analyses and conducted robustness checks of 110 articles published in leading economics and political science journals with mandatory data- and code-sharing policies. More than 85% of published claims were computationally reproducible. In robustness checks, 72% of statistically significant estimates remained significant and in the same direction, and the median reproduced effect size was 99% of the originally published effect size. Six independent research teams then examined 12 pre-specified hypotheses about the determinants of robustness: teams with more experience found lower levels of robustness, and robustness did not correlate with author characteristics or data availability.</p></details>
 </div>
 </div>
@@ -216,12 +212,10 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <p class="pub-title">AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science</p>
 <p class="pub-meta">with <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a>, <a href="https://valenta.dev/">David Valenta</a>, <a href="http://alexandrumarcoci.com/">Alexandru Marcoci</a>, et al. (272 authors in total; Institute for Replication)</p>
 <p class="pub-journal"><em>Proceedings of the National Academy of Sciences (PNAS)</em> 123(22): e2524747123 (2026)</p>
-<p class="pub-links"><a href="https://doi.org/10.1073/pnas.2524747123">Link</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1073/pnas.2524747123">Journal</a></p>
 <details><summary>Abstract</summary><p>Large language models (LLMs) such as ChatGPT are transforming how scientists conduct and validate research, yet computational reproducibility and error detection remain expensive and labor-intensive. We experimentally test how collaboration between researchers and LLM assistants influences the reproduction of quantitative social science findings. We randomly assigned 288 researchers to 103 teams working under three conditions: human-only, AI-assisted (ChatGPT as a collaborative tool), or AI-led (ChatGPT with minimal human oversight). Teams reproduced published results from leading social science journals, detected coding errors, and proposed robustness checks. Human-only and AI-assisted teams achieved comparable reproduction rates (94% vs. 91%), and human-only teams identified more major coding errors. Both substantially outperformed AI-led teams, which achieved a 37% reproduction rate, detected fewer errors, and proposed weaker robustness checks. Expert human judgment currently remains indispensable for reliable empirical verification.</p></details>
 </div>
 </div>
----
-
 ## Work in Progress
 
 <div class="pub">
@@ -237,8 +231,9 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <div class="pub-tag"><span class="tag well">Wellbeing &amp; Education</span></div>
 <div class="pub-body">
 <p class="pub-title">Coping with Chronic Stress: Socio-Emotional Training for Frontline Workers</p>
-<p class="pub-meta">with <a href="https://sites.google.com/view/michelleescobar/main">Michelle Escobar Carias</a> · <a href="https://www.socialscienceregistry.org/trials/18308">Pre-registration</a></p>
+<p class="pub-meta">with <a href="https://sites.google.com/view/michelleescobar/main">Michelle Escobar Carias</a></p>
 <p class="pub-status">Endline in progress</p>
+<p class="pub-links"><a href="https://www.socialscienceregistry.org/trials/18308">Pre-registration</a></p>
 <details><summary>Abstract</summary><p>Essential public-sector workers in low- and middle-income countries (teachers, health workers, police officers) operate under chronic stress, exposure to community violence, and institutional neglect of their mental health. Burnout, anxiety, and untreated trauma are pervasive among these frontline workers, yet rigorous evidence on scalable interventions to support their wellbeing remains nearly nonexistent. This gap matters not only to the workers themselves, but also to the quality of public services they deliver. We provide experimental evidence on whether socio-emotional resilience training can improve the mental health and professional effectiveness of essential workers, focusing on public school teachers in Guatemala. We evaluate SanaMente, a trauma-informed training program that builds skills in stress recognition, emotional regulation, and supportive workplace practices, using a school-level cluster-randomized trial across 120 schools targeting 600 teachers in three municipalities in Guatemala.</p></details>
 </div>
 </div>
@@ -248,7 +243,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <div class="pub-body">
 <p class="pub-title">Importance of Peers in Teaching: A Peer-Support Intervention on a Tutoring Platform</p>
 <p class="pub-meta">with <a href="https://alisher-batmanov.github.io/">Alisher Batmanov</a> · SSRN Working Paper (2025)</p>
-<p class="pub-links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552038">PDF</a></p>
+<p class="pub-links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552038">Paper</a></p>
 <details><summary>Abstract</summary><p>We design and test a novel tutor-training intervention on a tutoring platform, with a focus on peer-group discussions. Roughly 2,000 university-student volunteer tutors lead math sessions for around 8,000 schoolchildren. By comparing Social and Emotional Learning (SEL) training with and without peer-group discussions, we isolate the role of peer connections in improving teaching, self-confidence, and communication. Pilot results indicate that students assigned to tutors who participated in peer-group discussions show larger gains in endline math scores than those whose tutors trained individually or without SEL training; tutors trained in peer groups also feel more connected and supported.</p></details>
 </div>
 </div>
@@ -280,8 +275,6 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <p class="pub-meta">with <a href="https://www.rwi-essen.de/en/rwi/team/person/joerg-ankel-peters">Jörg Ankel-Peters</a>, <a href="https://www.rwi-essen.de/en/rwi/team/person/gunther-bensch">Gunther Bensch</a>, <a href="https://sites.google.com/site/abelbrodeur/">Abel Brodeur</a>, et al. · Mimeo (2026)</p>
 </div>
 </div>
-
----
 
 ## Pre-PhD Research
 

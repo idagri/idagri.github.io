@@ -9,11 +9,11 @@ author_profile: true
 
 <style>
 .tt{ border-collapse:collapse; width:100%; font-size:.85rem; margin:.5rem 0 .5rem; }
-.tt th{ text-align:left; background:rgba(33,145,140,.12); color:#13716b; font-weight:700;
-  padding:.32rem .55rem; border-bottom:2px solid rgba(33,145,140,.4);
+.tt th{ text-align:left; background:#e8eef7; color:#2f4a6e; font-weight:700;
+  padding:.32rem .55rem; border-bottom:2px solid #c3d2e6;
   font-size:.66rem; text-transform:uppercase; letter-spacing:.03em; }
 .tt td{ padding:.3rem .55rem; border-bottom:1px solid #ececec; vertical-align:top; line-height:1.35; }
-.tt tr:hover td{ background:rgba(33,145,140,.04); }
+.tt tr:hover td{ background:rgba(49,104,142,.04); }
 /* Column widths: the course and theme columns were taking all the slack and pushing
    "Student / Instructor" onto a second line. Widths are set on the header cells because
    the body cells use rowspan, so nth-child does not line up on continuation rows. */
@@ -26,11 +26,10 @@ author_profile: true
 .tt .c-name{ font-weight:600; }
 .tt .yr{ white-space:nowrap; }
 .tt .lvl{ display:inline-block; font-size:.6rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
-  color:#2a5e7e; background:rgba(49,104,142,.12); border:1px solid rgba(49,104,142,.28); border-radius:999px;
+  color:#2f4a6e; background:#f2f6fb; border:1px solid #c3d2e6; border-radius:999px;
   padding:.03rem .4rem; margin-left:.35rem; vertical-align:middle; white-space:nowrap; }
-.tt.ins th{ background:rgba(49,104,142,.13); color:#2a5e7e; border-bottom-color:rgba(49,104,142,.45); }
-.tt .grp td{ background:rgba(49,104,142,.09); font-weight:700; font-size:.64rem; text-transform:uppercase;
-  letter-spacing:.04em; color:#2a5e7e; padding:.28rem .55rem; }
+.tt .grp td{ background:#f2f6fb; font-weight:700; font-size:.64rem; text-transform:uppercase;
+  letter-spacing:.04em; color:#2f4a6e; padding:.28rem .55rem; }
 .tt .grp .grp-row{ display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; flex-wrap:wrap; }
 .tt .grp .grp-all{ flex:0 0 calc(19% - 1rem); text-align:left; line-height:1.35; text-transform:none; letter-spacing:0; font-weight:600; font-size:.72rem; color:#5b6470; }
 .tt .grp .grp-all a{ color:#2c6e8f; white-space:nowrap; }
@@ -64,10 +63,9 @@ html[data-theme="dark"] .eval-chip{ color:#6fd0c8; background:rgba(45,170,160,.1
   .tt td.evlinks{ white-space:normal; } }
 @media (max-width:40em){ .eval-chip{ float:none; margin:.2rem 0 .8rem; } .eval-chip-wrap{ text-align:center; } }
 html[data-theme="dark"] .tt td{ border-color:#3a3a3a; }
-html[data-theme="dark"] .tt th{ background:rgba(45,170,160,.18); color:#6fd0c8; }
-html[data-theme="dark"] .tt.ins th{ background:rgba(110,140,210,.18); color:#aebfe6; }
-html[data-theme="dark"] .tt .grp td{ background:rgba(110,140,210,.15); color:#aebfe6; }
-html[data-theme="dark"] .tt .lvl{ color:#aebfe6; background:rgba(110,140,210,.16); border-color:rgba(110,140,210,.4); }
+html[data-theme="dark"] .tt th{ background:#2c3644; color:#c3d0ea; border-bottom-color:#4a5a72; }
+html[data-theme="dark"] .tt .grp td{ background:#262e39; color:#c3d0ea; }
+html[data-theme="dark"] .tt .lvl{ color:#c3d0ea; background:#262e39; border-color:#4a5a72; }
 html[data-theme="dark"] .note{ color:#aaa; }
 html[data-theme="dark"] .fnotes{ color:#aaa; }
 </style>
