@@ -192,8 +192,8 @@ body .archive a.eval-chip{ font-size:.74rem; } .archive a.skills-all{ font-size:
 body .tt .grp .grp-all a{ color:var(--global-link-color) !important; }
 html[data-theme="dark"] body .tt thead{ background:transparent; }
 html[data-theme="dark"] body .tt th{ background:#2c3644; color:#c3d0ea; border-bottom-color:#4a5a72; }
-html[data-theme="dark"] body .proj-group h3, html[data-theme="dark"] body .ds-guide th{ color:#a9d3cf; }
-html[data-theme="dark"] body .ds-guide th{ border-color:#5f8586; }
+html[data-theme="dark"] body .proj-group h3{ color:inherit; }
+html[data-theme="dark"] body .ds-guide th{ color:#c3d0ea; border-color:#4a5a72; }
 html[data-theme="dark"] body .proj-group h3, html[data-theme="dark"] body .out-sec{ border-color:var(--rule); }
 html[data-theme="dark"] body .proj-tools, html[data-theme="dark"] .proj-wip{ color:#b4bbc2; }
 html[data-theme="dark"] body .adv-badge{ background:#5f8586; color:#fff; }
@@ -208,6 +208,12 @@ body .out-stats{ gap:1.1rem; } body .out-stat{ min-width:8rem; }
 body .tt .grp .grp-all{ font-size:.67rem; }
 /* section headings on the Outdoors and Lab pages follow the thin gray rule too */
 body .out-sec, body .proj-group h3{ border-bottom:1px solid var(--rule); }
+/* phone menu button: three thin lines in the text color, no gray box */
+.greedy-nav button{ background:transparent; padding:0 .45rem; }
+.greedy-nav .navicon, .greedy-nav .navicon:before, .greedy-nav .navicon:after{ width:24px; height:2px; background:var(--global-masthead-link-color); border-radius:1px; }
+.greedy-nav .navicon:before{ top:-7px; } .greedy-nav .navicon:after{ top:7px; }
+.greedy-nav button.close .navicon{ background:transparent; }
+.greedy-nav button.close .navicon:before, .greedy-nav button.close .navicon:after{ top:0; }
 .page__content .home-jmp{ margin:-.3rem 0 1.4rem; }
 .page__content .home-jmp-btns{ display:inline-flex; gap:.35rem; margin-left:.3rem; vertical-align:1px; }
 .page__content .home-jmp-btns a{ font-size:.7rem; font-weight:600; color:var(--ui-soft-text); background:var(--ui-soft-bg); border:1px solid var(--ui-soft-border); border-radius:4px; padding:.1rem .55rem; text-decoration:none; white-space:nowrap; }

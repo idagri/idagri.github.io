@@ -11,7 +11,7 @@ author_profile: true
 /* one hue (viridis teal), two shades: section (h2, global) > subsection (h3), with uncolored project cards (Ida, 2026-10-30) */
 .proj-group{ margin:1.4rem 0 1.7rem; }
 .proj-group h3{ border-bottom:2px solid rgba(33,145,140,.55); padding-bottom:.2rem; font-size:1.02rem;
-  margin-bottom:.2rem; color:#13716b; }
+  margin-bottom:.2rem; color:inherit; }
 .proj-intro{ font-size:.86rem; color:#585858; margin:.5rem 0 .2rem; line-height:1.55; }
 .proj-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:1rem 1.3rem; margin-top:.85rem; }
 .proj{ display:flex; gap:.75rem; align-items:flex-start; padding:.3rem 0; }
@@ -30,7 +30,7 @@ html[data-theme="dark"] .adv-badge{ background:#2daaa0; color:#0d1520; }
 .place{ display:inline-block; font-size:.74rem; font-weight:600; background:rgba(33,145,140,.13); color:#13716b;
   border:1px solid rgba(33,145,140,.3); border-radius:1rem; padding:.14rem .65rem; margin:.18rem .3rem .18rem 0; }
 @media (max-width:50em){ .proj-grid{ grid-template-columns:1fr; } }
-html[data-theme="dark"] .proj-group h3{ color:#6fd0c8; border-color:rgba(45,170,160,.5); }
+html[data-theme="dark"] .proj-group h3{ color:inherit; }
 html[data-theme="dark"] .proj-t{ color:#e6e9ec; }
 html[data-theme="dark"] .proj-d, html[data-theme="dark"] .proj-links, html[data-theme="dark"] .proj-intro{ color:#b5b5b5; }
 html[data-theme="dark"] .place{ background:rgba(45,170,160,.2); color:#6fd0c8; border-color:rgba(45,170,160,.4); }

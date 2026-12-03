@@ -10,8 +10,12 @@ redirect_from:
 
 <style>
 /* home page: little text, so it reads a size larger than the other pages on screens above a phone */
+/* section labels: a little larger, more space above than below */
+.page__content > p.home-sec{ font-size:1.12rem; font-weight:700; margin:1.9rem 0 .35rem; }
+.page__content > p.home-sec + ul{ margin-top:0; }
 @media screen and (min-width:768px){
   .page__content > p, .page__content > ul li{ font-size:1rem; }
+  .page__content > p.home-sec{ font-size:1.12rem; }
   .page__content .home-jmp-btns a{ font-size:.74rem; }
 }
 </style>
@@ -20,7 +24,7 @@ I am a PhD Candidate in the [Department of Economics at the University of Califo
 
 <p class="home-jmp"><b>Job market paper:</b> Feeding the City: Rural Productivity and Urban Structural Change <span class="home-jmp-btns"><a href="/files/Grigoryeva_JMP.pdf">Paper</a><a href="/files/Grigoryeva_JMP_slides.pdf">Slides</a></span></p>
 
-**Education**
+<p class="home-sec">Education</p>
 
 - PhD Candidate, Economics (University of California, San Diego, 2021-present)
   - <span class="edu-sub">Select PhD fellowships: NBER PhD Dissertation Fellowship, STEG PhD Research Grant, Canadian SSHRC PhD Fellowship</span>
@@ -28,7 +32,7 @@ I am a PhD Candidate in the [Department of Economics at the University of Califo
 - M.A., Urban Geography (University of British Columbia, 2017)
 - B.A., Economics with honors (National Research University Higher School of Economics, 2015)
 
-**Predoctoral Research**
+<p class="home-sec">Predoctoral Research</p>
 
 - Predoctoral Research Fellow, [Development Data Lab](https://www.devdatalab.org/), with Paul Novosad and Sam Asher (2020-2021)
 - [SIEPR Predoctoral Research Fellow](https://siepr.stanford.edu/programs/siepr-predoctoral-research-fellows-program), Stanford University, with Paulo Somaini and Brad Larsen (2019-2020)
