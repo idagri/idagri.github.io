@@ -21,7 +21,7 @@ redirect_from:
 }
 </style>
 
-I am a PhD Candidate in the [Department of Economics at the University of California, San Diego](http://economics.ucsd.edu/), and I am in the 2026-2027 job market.
+I am a PhD Candidate in [Economics at UC San Diego](http://economics.ucsd.edu/), and I am in the 2026-2027 job market.
 
 <p class="home-fields"><b>Fields:</b> Development Economics, Urban Economics, Behavioral &amp; Experimental Economics</p>
 
