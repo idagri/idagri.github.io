@@ -282,7 +282,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <div class="pub-tag"><span class="tag urban">Urban &amp; Migration</span></div>
 <div class="pub-body">
 <p class="pub-title">The Latin American Urbanization Puzzle: Structural Transformation and the Colonial Past</p>
-<p class="pub-meta">M.A. thesis, University of British Columbia</p>
+<p class="pub-meta">M.A. thesis, Department of Economics, University of British Columbia (2019)</p>
 <details><summary>Abstract</summary><p>The most urbanized continent, Latin America lags on the economic development expected of its high urbanization rates. Across the region, I find that while industrialization and resource rents explain some variation, they are insufficient to account for exceptionally high urbanization. I present suggestive evidence that the colonial past created an urban system later conducive to "urbanization without growth."</p></details>
 </div>
 </div>
