@@ -2,4 +2,24 @@
 <!-- GoatCounter (privacy-friendly, cookieless analytics) -- private dashboard: https://idagri.goatcounter.com -->
 <script data-goatcounter="https://idagri.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<!-- PDF downloads: a click (or middle click) on any link to one of this site's own PDFs is sent to
+     GoatCounter as an event named "pdf-<path>", e.g. "pdf-files/CV_Ida_Grigoryeva_2026.pdf", titled with
+     the link text; the same visitor clicking the same PDF again within 8 hours counts once -->
+<script>
+  (function () {
+    function countPdfClick(e) {
+      if (e.type === 'auxclick' && e.button !== 1) return
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null
+      if (!a || a.hostname !== location.hostname || !/\.pdf$/i.test(a.pathname)) return
+      if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return
+      window.goatcounter.count({
+        path: 'pdf-' + a.pathname.replace(/^\/+/, ''),
+        title: (a.textContent || '').replace(/\s+/g, ' ').trim().substr(0, 150) || a.pathname,
+        event: true
+      })
+    }
+    document.addEventListener('click', countPdfClick, false)
+    document.addEventListener('auxclick', countPdfClick, false)
+  })()
+</script>
 <!-- end custom analytics snippet -->
