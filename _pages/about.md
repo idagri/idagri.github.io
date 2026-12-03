@@ -8,6 +8,14 @@ redirect_from:
   - /about.html
 ---
 
+<style>
+/* home page: little text, so it reads a size larger than the other pages on screens above a phone */
+@media screen and (min-width:768px){
+  .page__content > p, .page__content > ul li{ font-size:1rem; }
+  .page__content .home-jmp-btns a{ font-size:.74rem; }
+}
+</style>
+
 I am a PhD Candidate in the [Department of Economics at the University of California, San Diego](http://economics.ucsd.edu/), and I am in the 2026-2027 job market.
 
 <p class="home-jmp"><b>Job market paper:</b> Feeding the City: Rural Productivity and Urban Structural Change <span class="home-jmp-btns"><a href="/files/Grigoryeva_JMP.pdf">Paper</a><a href="/files/Grigoryeva_JMP_slides.pdf">Slides</a></span></p>
