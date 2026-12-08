@@ -223,7 +223,7 @@ html[data-theme="dark"] .pub-legend{ color:#b9bdc2; }
 <div class="pub-body">
 <p class="pub-title">You're Better Than You Think: Does Revealing Hidden Talent with a Novel Assessment Improve Student Outcomes?</p>
 <p class="pub-meta">with <a href="https://sites.google.com/view/michelleescobar/main">Michelle Escobar Carias</a></p>
-<p class="pub-fund">Funding: NBER PhD Dissertation Fellowship on Identifying &amp; Nurturing Math Talent ($36,000)</p>
+<p class="pub-fund">Funding: NBER PhD Dissertation Fellowship on Identifying &amp; Nurturing Math Talent ($50,000)</p>
 </div>
 </div>
 
